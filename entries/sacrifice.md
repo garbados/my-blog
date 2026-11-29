@@ -2,6 +2,7 @@ title: Sacrifice
 description: It only works when it's something important to you.
 tags:
 - spooky
+- old
 created_at: 2026-05-29T03:31:07.720Z
 
 # Sacrifice

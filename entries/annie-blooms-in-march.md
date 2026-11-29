@@ -5,6 +5,7 @@ tags:
 - collection
 - theater
 - spooky
+- old
 created_at: 2026-03-17T03:17:35.626Z
 
 # The Spirit and the Animal

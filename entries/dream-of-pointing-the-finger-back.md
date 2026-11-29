@@ -2,6 +2,7 @@ title: Dream of Pointing the Finger Back
 description: I have a recurring dream set in the decolonized Americas...
 tags:
 - poetry
+- old
 created_at: 2026-03-09T01:58:58.587Z
 
 # Dream of Pointing the Finger Back

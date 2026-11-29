@@ -2,7 +2,6 @@ title: The Killer is in the House
 description: He has nowhere to run. A decolonial meditation.
 tags:
 - essay
-- featured
 created_at: 2024-11-05T00:00:00.000Z
 
 # The Killer is in the House

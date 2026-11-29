@@ -2,6 +2,7 @@ title: To my pa'ti
 description: A letter in Fae, transcribed and annotated.
 tags:
 - poetry
+- old
 created_at: 2026-06-22T21:12:23.051Z
 
 # To my pa'ti
