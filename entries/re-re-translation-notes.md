@@ -1,4 +1,4 @@
-title: Re: Re: Translation Notes
+title: "Re: Re: Translation Notes"
 description: Yes, commander, I do insist on writing this in English.
 tags:
 - poetry
