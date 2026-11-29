@@ -2,17 +2,12 @@ title: Out of Order
 description: It is 1945, and 1961, and 1968, and 2024, and 2045, and today, and tomorrow, and forever.
 tags:
 - poetry
+- spooky
 created_at: 2026-06-28T23:49:37.838Z
 
 # Out of Order
 
 *A prose poem in conversation with Robert F Williams' "Negroes with Guns", J Sakai's "Settlers", Edward Benton-Banai's "Mishomis Book", and M E O'Brien and Eman Abdelhadi's "Everything for Everyone"; after the work of Dr Matthew E Henry, particularly “oh God! please stop!!”*
-
-*This piece will be a part of a character performance prepared for the [Shady Pines Festival](https://www.shadypinesradio.com/festival). In that performance, it comes from a character known as the Visitor, a traveler from the future who has come to the past to understand their ancestors and their world, to report on how they could be so cruel. The Visitor prefaces this work like this:*
-
-> The scientists of my homeland have this time-travel thing pretty well figured out, enough that in my native tongue, _Ba-thumirai_, we talk about time with tenses I doubt you'd understand. If something has happened, but won't happen, and will happen, and is happening, you gotta conjugate for that.
->
-> Still, if you do enough spelunking through the crevices of possibility, you hit your head more than a few times. It gets hard to remember which way is up, or down, or in, or out, or whether home is a dream or a feeling or some kind of injury. Everything gets out of order. Everything is-
 
 The year is 1961 and Robert F Williams walks in a picket line that closes a swimming pool. The picket agitates for a new pool, abiding segregation, to keep children from drowning in creeks. The year is 2026 and Danez Smith is at a mic, laughing, "I don't need white people asking if I've ever heard of racism." They laugh about how many people at an event "definitely would have owned slaves."
 
